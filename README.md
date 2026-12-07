@@ -1,13 +1,22 @@
 <div align="center">
-  <img src="https://github.com/vikasboddu11.png" alt="Vikas Boddu's GitHub profile photo" width="150" height="150" style="border-radius: 50%;" />
-  <h1>Hi, I'm Vikas Boddu 👋</h1>
-  <p><strong>Full-Stack Developer · React &amp; MERN · AI Enthusiast</strong></p>
+  <table>
+    <tr>
+      <td align="center" valign="middle" width="180">
+        <img src="https://github.com/vikasboddu11.png?size=280" alt="Vikas Boddu's GitHub profile photo" width="150" height="150" />
+      </td>
+      <td align="center" valign="middle">
+        <h1>Hi, I'm Vikas Boddu 👋</h1>
+        <p><strong>Full-Stack Developer · React &amp; MERN · AI Enthusiast</strong></p>
+        <p>
+          <a href="https://portfolio-r1gt.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-5B7CFA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" /></a>
+          <a href="https://www.linkedin.com/in/vikas-boddu-49a891299"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+          <a href="https://github.com/vikasboddu11"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow me on GitHub" /></a>
+          <a href="mailto:vikas934776@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+        </p>
+      </td>
+    </tr>
+  </table>
   <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&pause=1200&color=5B7CFA&center=true&vCenter=true&width=560&lines=Building+thoughtful+web+experiences;Developing+with+the+MERN+stack;Exploring+AI-powered+applications" alt="Animated introduction" />
-  <p>
-    <a href="https://portfolio-r1gt.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-5B7CFA?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/vikas-boddu-49a891299"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:vikas934776@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-555?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  </p>
 </div>
 
 ---
@@ -49,8 +58,8 @@ A responsive movie browser with search, sorting, reusable components, and dark m
 ## GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vikasboddu11&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Vikas's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikasboddu11&layout=compact&hide_border=true&theme=transparent" alt="Most-used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vikasboddu11&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&cache_seconds=86400" alt="Vikas's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikasboddu11&layout=compact&hide_border=true&theme=tokyonight&cache_seconds=86400" alt="Most-used languages" />
 </div>
 
 ## Education
