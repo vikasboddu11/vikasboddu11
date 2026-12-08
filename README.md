@@ -3,8 +3,9 @@
 <img src="https://github.com/vikasboddu11.png"
      width="150"
      height="150"
-     style="border-radius: 50%;"
-     alt="Vikas Boddu GitHub Profile Picture"/>
+     style="border-radius: 50%; object-fit: cover;"
+     alt="Vikas Boddu"/>
+     
 # Vikas Boddu 👋
 
 ### Full Stack Developer | MERN Stack | React.js | Next.js
