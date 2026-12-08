@@ -1,8 +1,6 @@
 
 <div align="center">
 
-<img src="https://github.com/vikasboddu11.png" width="180" height="180" style="border-radius: 50%;" alt="Vikas Boddu" />
-
 # Vikas Boddu 👋
 
 ### Full Stack Developer | MERN Stack | React.js | Next.js
@@ -12,19 +10,21 @@
 Motivated by building responsive web applications, developing useful software solutions, and learning how to create reliable applications from frontend to backend.
 
 <p>
-  <a href="https://www.linkedin.com/in/vikas-boddu-49a891299">
+  <a href="https://www.linkedin.com/in/vikas-boddu-49a891299" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://portfolio-r1gt.onrender.com/">
+  <a href="https://portfolio-r1gt.onrender.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-Featured_Projects-6EE7B7?style=for-the-badge&logo=github&logoColor=181717" alt="Portfolio"/>
   </a>
   <a href="mailto:vikas934776@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://github.com/vikasboddu11">
+  <a href="https://github.com/vikasboddu11" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
   </a>
 </p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=6EE7B7&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Applications+with+MERN;Developing+Responsive+UIs+with+React+%2B+Next.js;Integrating+REST+APIs+and+Databases;Exploring+AI+and+LLM+Powered+Applications" alt="Building full-stack applications with MERN; developing responsive UIs with React and Next.js; integrating APIs and databases; exploring AI applications"/>
 
 </div>
 
@@ -71,10 +71,10 @@ A full-stack notes management application that allows users to create, manage, s
 - Implemented API error handling and deployed the application using Render.
 
 <p>
-  <a href="https://github.com/vikasboddu11/notes-app">
+  <a href="https://github.com/vikasboddu11/notes-app" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Notes app source code"/>
   </a>
-  <a href="https://notes-frontend-new.onrender.com/">
+  <a href="https://notes-frontend-new.onrender.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=render&logoColor=white" alt="Notes app live demo"/>
   </a>
 </p>
@@ -91,10 +91,10 @@ An AI-powered application that helps users improve their resumes and generate co
 - Added job description keyword analysis and ATS score estimation.
 
 <p>
-  <a href="https://github.com/vikasboddu11/AI-Resume-Builder">
+  <a href="https://github.com/vikasboddu11/AI-Resume-Builder" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="AI Resume Builder source code"/>
   </a>
-  <a href="https://ai-resume-builder-psi-hazel.vercel.app/">
+  <a href="https://ai-resume-builder-psi-hazel.vercel.app/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Resume Builder live demo"/>
   </a>
 </p>
@@ -110,10 +110,10 @@ An employee management application designed to manage employee records and simpl
 - Built application workflows for managing employee data.
 
 <p>
-  <a href="https://github.com/vikasboddu11/Employee_Management">
+  <a href="https://github.com/vikasboddu11/Employee_Management" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Employee Management source code"/>
   </a>
-  <a href="https://employee-management-i2j0.onrender.com/">
+  <a href="https://employee-management-i2j0.onrender.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Employee Management live demo"/>
   </a>
 </p>
@@ -129,10 +129,10 @@ A responsive movie browsing application with search, sorting, and interactive us
 - Created reusable React components to improve maintainability and user experience.
 
 <p>
-  <a href="https://github.com/vikasboddu11/react-movies-app">
+  <a href="https://github.com/vikasboddu11/react-movies-app" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="React Movies source code"/>
   </a>
-  <a href="https://react-movies-app-uj7m.onrender.com/">
+  <a href="https://react-movies-app-uj7m.onrender.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=render&logoColor=white" alt="React Movies live demo"/>
   </a>
 </p>
@@ -186,9 +186,9 @@ Open to entry-level software development opportunities, collaborative projects, 
 
 <p>
   <a href="mailto:vikas934776@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/vikas-boddu-49a891299">LinkedIn</a> ·
-  <a href="https://github.com/vikasboddu11">GitHub</a> ·
-  <a href="https://portfolio-r1gt.onrender.com/">Portfolio</a>
+  <a href="https://www.linkedin.com/in/vikas-boddu-49a891299" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+  <a href="https://github.com/vikasboddu11" target="_blank" rel="noopener noreferrer">GitHub</a> ·
+  <a href="https://portfolio-r1gt.onrender.com/" target="_blank" rel="noopener noreferrer">Portfolio</a>
 </p>
 
 <div align="center">
