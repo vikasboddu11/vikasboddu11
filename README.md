@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="https://github.com/vikasboddu11.png" width="180" height="180" style="border-radius: 50%;" alt="Vikas Boddu" />
+
 # Vikas Boddu 👋
 
 ### Full Stack Developer | MERN Stack | React.js | Next.js
@@ -23,8 +25,6 @@ Motivated by building responsive web applications, developing useful software so
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
   </a>
 </p>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=6EE7B7&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Applications+with+MERN;Developing+Responsive+UIs+with+React+%2B+Next.js;Integrating+REST+APIs+and+Databases;Exploring+AI+and+LLM+Powered+Applications" alt="Building full-stack applications with MERN; developing responsive UIs with React and Next.js; integrating APIs and databases; exploring AI applications"/>
 
 </div>
 
