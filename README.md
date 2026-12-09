@@ -173,10 +173,6 @@ Siddartha High School, Telangana
 - **CGPA:** 10/10
 - **Year:** 2020
 
-## 🏆 Certifications
-
-- No certifications currently listed.
-
 ## 📌 Currently Focusing On
 
 - Strengthening React.js, Next.js, and JavaScript fundamentals.
